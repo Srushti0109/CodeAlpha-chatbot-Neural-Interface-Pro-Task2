@@ -1,0 +1,26 @@
+[
+    {
+        "question": "What is Artificial Intelligence?",
+        "answer": "AI is a branch of computer science that aims to create systems capable of performing tasks that typically require human intelligence, such as visual perception and decision-making."
+    },
+    {
+        "question": "What is algorithmic bias?",
+        "answer": "Algorithmic bias occurs when an AI system produces results that are systemically prejudiced due to erroneous assumptions in the machine learning process or biased training data."
+    },
+    {
+        "question": "What is the role of NLP in chatbots?",
+        "answer": "Natural Language Processing (NLP) allows chatbots to understand, interpret, and respond to human language in a way that is both meaningful and contextually relevant."
+    },
+    {
+        "question": "How does cosine similarity work?",
+        "answer": "Cosine similarity measures the similarity between two vectors by calculating the cosine of the angle between them, which helps in finding how close two pieces of text are in meaning."
+    },
+    {
+        "question": "Who is the developer of this project?",
+        "answer": "This project was developed by Srushti, a BSc IT student, as part of her AI internship tasks."
+    },
+    {
+        "question": "Who developed this chatbot?",
+        "answer": "This chatbot was developed by Srushti as part of Task 2 for an AI Internship project."
+    }
+]
